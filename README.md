@@ -30,6 +30,14 @@ O projeto foi estruturado utilizando arquitetura em camadas seguindo o padrão M
 📁 Views → Interface gráfica WinForms
 📁 Utils → Gerenciamento de conexão com banco de dados
 
+## 📊 Arquitetura e Fluxo
+
+![Arquitetura do Sistema](img/Fluxograma Miro.jpg)
+<img width="1043" height="784" alt="image" src="https://github.com/user-attachments/assets/bc31e0c7-a469-41cb-a8fe-13a45411bcd9" />
+
+🔗 Fluxograma completo no Miro:  
+[Visualizar Arquitetura no Miro](https://miro.com/welcomeonboard/RFlZNWUxcitEWjJyM2lKcEhIWTZleGNaczgwZXhqV0d6ZzhCbm9PcW5Hd1ZXeG9yYkZtQnRFOVM2ZkhoZWZlY1gvdms2ZlIvdXF6V3lITmNOcFRJZ0JsMXNQRzdMZzNSTURFMDM3Vi9hWHdLYXoxZnVIcy9aTjlVblhRK293cmNBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=7854387880)
+
 🔄 Fluxo da Aplicação
 
 Usuário
